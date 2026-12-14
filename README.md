@@ -53,34 +53,35 @@ In Visual Studio on Windows, open the `.cpp` file and use **Local Windows Debugg
 
 In this README, add a short explanation written in your own words. State what your program does, which course topics it uses, and paste a sample run from a session you actually completed.
 
-The sample session below is only an illustration of format. Your program will differ.
+ACTUAL SAMPLE RUN FROM A SESSION I ACTUALLY COMPLETED
 
 ```
-Name: Ada Lee
-Score: 91.5
-Name: Ben
-Score: 78
-Name: Cy
-Score: 64.25
+CIS 5 Final Project
 
-Name      Score
-Ada Lee    91.5
-Ben        78.0
-Cy         64.2
-Wrote report.txt
+Enter missing name for Student 2: Andy
+
+Name     ID   Score
+Louis     1      1.3
+Andy      2      1.6
+Milo      3      2.9
+Gunner    4      0.7
+Xavier    5      2.2
+Jahseh    6      1.9
+
+Milo is the Student of the Month!
 ```
 
-Example write-up:
+ACTUAL write-up:
 
 ```
-This program reads three names and scores, prints a table that lines up, and writes the same table to a file. setw and left/right set the columns. A struct holds each row. A pointer is used to update a count. I used getline so a name can have a space.
+This program uses an array where each element is of a given "Student" struct (Name, ID, GPA). It uses ctime, cstdlib, and cctype to randomize the GPA's for each student and getline and cin are used to input the name of a student who's name is missing. iomanip and setw are used to format the information into columns to form a table. Finally, the highest gpa of the elements is found using pointers and references and the name associated with the highest gpa is printed as the student of the month.
 ```
 
 ## Demo Video
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-**Demo video link:** _add your link here_
+**Demo video link:** https://youtu.be/OcJEk87Jrro
 
 ## Submission
 
